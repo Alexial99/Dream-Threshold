@@ -1,0 +1,23 @@
+{
+  "app": {
+    "title": "Dream Threshold",
+    "subtitle": "On the Threshold of Sleep"
+  },
+  "menu": {
+    "newGame": "New Game",
+    "continue": "Continue",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "game": {
+    "loading": "Loading…",
+    "pressEsc": "ESC — menu",
+    "placeholderHint": "Chapter I will begin soon. This is the Sprint 1 test scene.",
+    "comingSoon": "soon"
+  },
+  "chapters": {
+    "ch01": {
+      "title": "Chapter I — The Room That Remembers"
+    }
+  }
+}

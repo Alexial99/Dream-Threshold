@@ -1,0 +1,23 @@
+{
+  "app": {
+    "title": "Dream Threshold",
+    "subtitle": "На пороге сна"
+  },
+  "menu": {
+    "newGame": "Новая игра",
+    "continue": "Продолжить",
+    "settings": "Настройки",
+    "language": "Язык"
+  },
+  "game": {
+    "loading": "Загрузка…",
+    "pressEsc": "ESC — меню",
+    "placeholderHint": "Глава I скоро начнётся. Пока это тестовая сцена Sprint 1.",
+    "comingSoon": "скоро"
+  },
+  "chapters": {
+    "ch01": {
+      "title": "Глава I — Комната, которая помнит"
+    }
+  }
+}

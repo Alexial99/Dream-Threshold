@@ -429,19 +429,19 @@ Sprint 6  [Polish+Release] █████████████████�
 
 ---
 
-### Sprint 1 — Foundation (Эпик E-01, E-09 частично)
+### Sprint 1 — Foundation (Эпик E-01, E-09 частично) ✅
 
-| ID | User Story | Задачи | SP |
-|----|------------|--------|-----|
-| S1-1 | Как разработчик, я создаю проект | `npm create vite`, TS, ESLint, Prettier | 2 |
-| S1-2 | Как разработчик, я подключаю Phaser | Phaser 3, базовый config, resize | 3 |
-| S1-3 | Как разработчик, я связываю React и Phaser | `PhaserGame.tsx`, lifecycle mount/unmount | 5 |
-| S1-4 | Как игрок, я вижу загрузку | BootScene, PreloadScene, progress bar | 3 |
-| S1-5 | Как игрок, я попадаю в главное меню | React MainMenu, кнопка New Game | 2 |
-| S1-6 | Как разработчик, я настраиваю store | Zustand: chapter, scene, flags | 2 |
-| S1-7 | Как разработчик, я готовлю i18n | i18next: `ru.json`, пустой `en.json`, хук `t()` | 2 |
+| ID | User Story | Задачи | SP | Статус |
+|----|------------|--------|-----|--------|
+| S1-1 | Как разработчик, я создаю проект | Vite, TS, ESLint, Prettier, `.gitignore` | 2 | ✅ |
+| S1-2 | Как разработчик, я подключаю Phaser | Phaser 3, базовый config, resize | 3 | ✅ |
+| S1-3 | Как разработчик, я связываю React и Phaser | `PhaserGame.tsx`, lifecycle mount/unmount | 5 | ✅ |
+| S1-4 | Как игрок, я вижу загрузку | BootScene, PreloadScene, progress bar | 3 | ✅ |
+| S1-5 | Как игрок, я попадаю в главное меню | React MainMenu, кнопка New Game | 2 | ✅ |
+| S1-6 | Как разработчик, я настраиваю store | Zustand: chapter, scene, flags | 2 | ✅ |
+| S1-7 | Как разработчик, я готовлю i18n | i18next: `ru.json`, `en.json`, хук `t()` | 2 | ✅ |
 
-**Sprint Goal:** Запускается пустая Phaser-сцена из React-меню; строки UI через i18n.
+**Sprint Goal:** ✅ Запускается Phaser-сцена из React-меню; строки UI через i18n.
 
 ---
 
